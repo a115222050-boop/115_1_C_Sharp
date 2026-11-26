@@ -1,7 +1,28 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\m303\\Documents\\GitHub\\115_1_C_Sharp\\115_11_19\\\u6821\u5712\u5668\u6750\u501F\u7528\u8CBB\u8A66\u7B97\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3ED24417-9695-40FE-976B-604B4C07F231}|EquipmentRental\\EquipmentRental.csproj|c:\\users\\m303\\documents\\github\\115_1_c_sharp\\115_11_19\\\u6821\u5712\u5668\u6750\u501F\u7528\u8CBB\u8A66\u7B97\\equipmentrental\\rentalform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ED24417-9695-40FE-976B-604B4C07F231}|EquipmentRental\\EquipmentRental.csproj|solutionrelative:equipmentrental\\rentalform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ED24417-9695-40FE-976B-604B4C07F231}|EquipmentRental\\EquipmentRental.csproj|c:\\users\\m303\\documents\\github\\115_1_c_sharp\\115_11_19\\\u6821\u5712\u5668\u6750\u501F\u7528\u8CBB\u8A66\u7B97\\equipmentrental\\rentalform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3ED24417-9695-40FE-976B-604B4C07F231}|EquipmentRental\\EquipmentRental.csproj|solutionrelative:equipmentrental\\rentalform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ED24417-9695-40FE-976B-604B4C07F231}|EquipmentRental\\EquipmentRental.csproj|c:\\users\\m303\\documents\\github\\115_1_c_sharp\\115_11_19\\\u6821\u5712\u5668\u6750\u501F\u7528\u8CBB\u8A66\u7B97\\equipmentrental\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ED24417-9695-40FE-976B-604B4C07F231}|EquipmentRental\\EquipmentRental.csproj|solutionrelative:equipmentrental\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ED24417-9695-40FE-976B-604B4C07F231}|EquipmentRental\\EquipmentRental.csproj|c:\\users\\m303\\documents\\github\\115_1_c_sharp\\115_11_19\\\u6821\u5712\u5668\u6750\u501F\u7528\u8CBB\u8A66\u7B97\\equipmentrental\\equipmentrental.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{3ED24417-9695-40FE-976B-604B4C07F231}|EquipmentRental\\EquipmentRental.csproj|solutionrelative:equipmentrental\\equipmentrental.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ED24417-9695-40FE-976B-604B4C07F231}|EquipmentRental\\EquipmentRental.csproj|c:\\users\\m303\\documents\\github\\115_1_c_sharp\\115_11_19\\\u6821\u5712\u5668\u6750\u501F\u7528\u8CBB\u8A66\u7B97\\equipmentrental\\equipmentrental.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3ED24417-9695-40FE-976B-604B4C07F231}|EquipmentRental\\EquipmentRental.csproj|solutionrelative:equipmentrental\\equipmentrental.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,8 +30,75 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RentalForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\m303\\Documents\\GitHub\\115_1_C_Sharp\\115_11_19\\\u6821\u5712\u5668\u6750\u501F\u7528\u8CBB\u8A66\u7B97\\EquipmentRental\\RentalForm.Designer.cs",
+              "RelativeDocumentMoniker": "EquipmentRental\\RentalForm.Designer.cs",
+              "ToolTip": "C:\\Users\\m303\\Documents\\GitHub\\115_1_C_Sharp\\115_11_19\\\u6821\u5712\u5668\u6750\u501F\u7528\u8CBB\u8A66\u7B97\\EquipmentRental\\RentalForm.Designer.cs",
+              "RelativeToolTip": "EquipmentRental\\RentalForm.Designer.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAlwHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T07:21:38.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RentalForm.cs [\u8A2D\u8A08]",
+              "DocumentMoniker": "C:\\Users\\m303\\Documents\\GitHub\\115_1_C_Sharp\\115_11_19\\\u6821\u5712\u5668\u6750\u501F\u7528\u8CBB\u8A66\u7B97\\EquipmentRental\\RentalForm.cs",
+              "RelativeDocumentMoniker": "EquipmentRental\\RentalForm.cs",
+              "ToolTip": "C:\\Users\\m303\\Documents\\GitHub\\115_1_C_Sharp\\115_11_19\\\u6821\u5712\u5668\u6750\u501F\u7528\u8CBB\u8A66\u7B97\\EquipmentRental\\RentalForm.cs [\u8A2D\u8A08]",
+              "RelativeToolTip": "EquipmentRental\\RentalForm.cs [\u8A2D\u8A08]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T07:21:20.568Z",
+              "EditorCaption": " [\u8A2D\u8A08]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\m303\\Documents\\GitHub\\115_1_C_Sharp\\115_11_19\\\u6821\u5712\u5668\u6750\u501F\u7528\u8CBB\u8A66\u7B97\\EquipmentRental\\Program.cs",
+              "RelativeDocumentMoniker": "EquipmentRental\\Program.cs",
+              "ToolTip": "C:\\Users\\m303\\Documents\\GitHub\\115_1_C_Sharp\\115_11_19\\\u6821\u5712\u5668\u6750\u501F\u7528\u8CBB\u8A66\u7B97\\EquipmentRental\\Program.cs",
+              "RelativeToolTip": "EquipmentRental\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T07:21:16.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EquipmentRental",
+              "DocumentMoniker": "C:\\Users\\m303\\Documents\\GitHub\\115_1_C_Sharp\\115_11_19\\\u6821\u5712\u5668\u6750\u501F\u7528\u8CBB\u8A66\u7B97\\EquipmentRental\\EquipmentRental.csproj",
+              "RelativeDocumentMoniker": "EquipmentRental\\EquipmentRental.csproj",
+              "ToolTip": "C:\\Users\\m303\\Documents\\GitHub\\115_1_C_Sharp\\115_11_19\\\u6821\u5712\u5668\u6750\u501F\u7528\u8CBB\u8A66\u7B97\\EquipmentRental\\EquipmentRental.csproj",
+              "RelativeToolTip": "EquipmentRental\\EquipmentRental.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-26T07:20:42.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EquipmentRental",
+              "DocumentMoniker": "C:\\Users\\m303\\Documents\\GitHub\\115_1_C_Sharp\\115_11_19\\\u6821\u5712\u5668\u6750\u501F\u7528\u8CBB\u8A66\u7B97\\EquipmentRental\\EquipmentRental.csproj",
+              "RelativeDocumentMoniker": "EquipmentRental\\EquipmentRental.csproj",
+              "ToolTip": "C:\\Users\\m303\\Documents\\GitHub\\115_1_C_Sharp\\115_11_19\\\u6821\u5712\u5668\u6750\u501F\u7528\u8CBB\u8A66\u7B97\\EquipmentRental\\EquipmentRental.csproj",
+              "RelativeToolTip": "EquipmentRental\\EquipmentRental.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-26T07:20:24.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
